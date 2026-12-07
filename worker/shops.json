@@ -1,0 +1,107 @@
+[
+  {
+    "id":2026951475,"name":"전야제","category":"음식점","district":"부평동","theme":"food",
+    "address":"인천 부평구 경원대로1367번길 12 1층",
+    "description":"점심에는 가정식 백반, 저녁에는 육전과 파무침을 내는 부평의 전집입니다. 매장 안내에 따르면 입식 테이블은 약 여섯 개이며 포장과 예약이 가능합니다.",
+    "sourceUrl":"https://map.naver.com/p/entry/place/2026951475","sourceCheckedOn":"2026-12-02",
+    "visitGuide":{
+      "purpose":"식사","highlight":"점심 백반부터 저녁 모둠전까지","service":"입식 테이블 약 6개 · 예약·포장 가능","parking":"매장 주차 불가",
+      "filmed":"2026년 6월","streetUrl":"https://viewer.map.naver.com/panorama?id=tGsVfIcBMtW0D4tnAmkFXg&holder=place&heading=52.31&tilt=2.63&fov=90",
+      "photo":{"url":"https://panorama.map.naver.com/api/v2/thumbnail/tGsVfIcBMtW0D4tnAmkFXg?heading=53&tilt=-12&fov=64&width=800&height=400","localUrl":"/images/storefront-2026951475.jpg","title":"골목에서 본 입구","alt":"전야제 흰 간판 아래 유리문. 왼쪽 입간판 뒤로 밝은 입구 바닥과 어두운 골목 바닥이 만난다.","caption":"입간판 오른쪽, 밝은색 바닥의 앞쪽 가장자리에 높이 차가 보입니다.","marker":{"x":51,"y":75.5,"label":"가게 앞 단차"}},
+      "entrance":"골목 모퉁이의 흰색 전야제 간판 아래가 입구입니다. 촬영 당시 입구 앞에 입간판이 있고 도로와 매장 앞 바닥 사이에 높이 차가 보입니다.",
+      "scope":"문턱 높이와 경사로 유무는 사진에서 식별하기 어렵습니다.","ask":"입간판을 지나 휠체어가 통과할 폭이 있나요? 입구 턱을 넘는 경사로가 있나요?"
+    },
+    "business":{
+      "hours":"월~토 11:00~24:00 · 라스트오더 23:30\n매주 일요일 휴무\n설·추석 당일과 다음 날 휴무",
+      "directions":"부평역 5번 출구에서 약 351m. 부평역 사거리에서 좌회전한 뒤 북인천우체국 앞 골목으로 들어갑니다.",
+      "phone":"0507-1468-7007","facilities":["포장","단체 이용 가능","예약","무선 인터넷","간편결제","입식 좌석","매장 주차 불가"],
+      "menu":[{"name":"점심 가정식 백반","price":9000},{"name":"육전&파무침","price":20000},{"name":"모둠전","price":25000},{"name":"해물파전","price":15000},{"name":"김치전","price":10000},{"name":"녹두빈대떡","price":10000},{"name":"맵닭","price":18000},{"name":"얼큰순두부","price":13000}]
+    }
+  },
+  {
+    "id":1418825189,"name":"진수선실","category":"옷수선","district":"구월동","theme":"sewing",
+    "address":"인천 남동구 예술로 198 1층 97호 (CGV건물 지상1층)",
+    "description":"예술회관역 인근 CGV 건물 안의 옷수선집입니다. 가게 소개에 따르면 간단한 작업은 당일 수선이 가능합니다. 옷감과 수선 부위를 알려주면 예상 비용과 수령일을 문의할 수 있어요.",
+    "sourceUrl":"https://map.naver.com/p/entry/place/1418825189","sourceCheckedOn":"2026-12-02",
+    "visitGuide":{
+      "purpose":"수선","highlight":"CGV 건물 안, 당일 수선 문의","service":"간단한 작업 당일 수선 가능 · 카드형 지역화폐","parking":"주차 가능 · 요금은 매장 문의",
+      "filmed":"2026년 6월","streetUrl":"https://viewer.map.naver.com/panorama?id=mFtS9qWHiOjqz9sAWpflJw&holder=place&heading=94.36&tilt=10.00&fov=120",
+      "photo":{"url":"https://panorama.map.naver.com/api/v2/thumbnail/mFtS9qWHiOjqz9sAWpflJw?heading=94.36&tilt=10&fov=85&width=800&height=400","localUrl":"/images/storefront-1418825189.jpg","title":"대로에서 본 건물 외관","alt":"진수선실이 입점한 CGV 건물을 대로 건너편에서 본 모습. 1층 앞에 나무와 차들이 보인다.","caption":"수선실은 이 건물 1층 97호에 있습니다. 이 사진에서는 실내 통로와 매장 문턱이 보이지 않습니다."},
+      "entrance":"거리뷰에는 대로 건너편에서 본 CGV와 홈플러스 건물이 나옵니다. 수선실 안내는 CGV 건물 오른쪽 입구로 들어가 지상 1층 97호를 찾으라고 합니다.",
+      "scope":"거리뷰 촬영 범위는 건물 바깥까지입니다. 97호까지 이어지는 실내 통로의 턱과 경사로는 보이지 않습니다.","ask":"CGV 건물 오른쪽 출입구에서 97호까지 계단을 거치나요? 턱 없는 출입구는 어느 쪽인가요?"
+    },
+    "business":{
+      "hours":"매일 10:30~20:00\n매달 셋째 화요일 정기 휴무",
+      "directions":"예술회관역 1번 출구에서 약 108m. 홈플러스 입구가 아닌 CGV 건물 오른쪽 입구로 들어갑니다.",
+      "phone":"010-5169-0520","facilities":["주차","카드형 지역화폐"],"menu":[]
+    }
+  },
+  {
+    "id":2091688571,"name":"커피퐁당","category":"카페","district":"만수동","theme":"coffee",
+    "address":"인천 남동구 장승남로47번길 32-8 1층",
+    "description":"만수동 골목의 분홍색 건물 1층 카페입니다. 케냐 AA 아메리카노를 판매하며 매장 앞 무료 주차를 안내합니다. 일요일은 평일보다 일찍 문을 닫습니다.",
+    "sourceUrl":"https://map.naver.com/p/entry/place/2091688571","sourceCheckedOn":"2026-12-02",
+    "visitGuide":{
+      "purpose":"커피","highlight":"분홍빛 골목 카페의 케냐 AA 한 잔","service":"단체 이용 · 남녀 화장실 구분","parking":"매장 앞 무료 주차",
+      "filmed":"2026년 3월","streetUrl":"https://viewer.map.naver.com/panorama?id=0TEo-VNfZwD6f2x_OXC5jw&holder=place&heading=153.81&tilt=10.00&fov=120",
+      "photo":{"url":"https://panorama.map.naver.com/api/v2/thumbnail/0TEo-VNfZwD6f2x_OXC5jw?heading=162&tilt=-9&fov=63&width=800&height=400","localUrl":"/images/storefront-2091688571.jpg","title":"골목에서 본 유리문 입구","alt":"커피퐁당의 분홍색 외벽과 유리문. 문 앞에 계단 모서리가 보이고 흰 차량이 왼쪽을 가린다.","caption":"유리문 앞, 흰 차 오른쪽으로 계단의 가장자리가 드러납니다.","marker":{"x":73.5,"y":75.6,"label":"유리문 앞 계단"}},
+      "entrance":"분홍색 외벽과 커피퐁당 간판 아래에 유리문이 있습니다. 촬영 당시 유리문 앞 바닥에 단차가 보이고, 주차 차량이 출입구 한쪽을 가리고 있습니다.",
+      "scope":"단차의 높이와 옆쪽 우회로·이동식 경사로 유무는 사진만으로 확인하기 어렵습니다.","ask":"유리문 앞 턱을 피하는 경로 또는 이동식 경사로가 있나요? 차가 서 있어도 입구로 들어갈 수 있나요?"
+    },
+    "business":{
+      "hours":"월~토 09:00~21:00\n일요일 09:00~17:00",
+      "directions":"남동구청역 3번 출구에서 약 536m. 장승남로47번길 32-8 건물 1층에 있습니다.",
+      "phone":"0507-1453-2025","facilities":["단체 이용 가능","남녀 화장실 구분","간편결제","매장 앞 무료 주차"],
+      "menu":[{"name":"케냐 AA 아메리카노","price":3000}]
+    }
+  },
+  {
+    "id":9100000001,"name":"모퉁이 로스터스","category":"카페","district":"부평동","theme":"coffee",
+    "address":"인천 부평구 경원대로1367번길 24 1층",
+    "description":"부평역과 전야제 사이 골목 모퉁이에 자리한 로스터리 카페입니다. 매일 아침 볶는 하우스 블렌드 드립 커피와 바스크 치즈케이크를 준비해 두고, 점심 식사 뒤 편히 쉬어 가기 좋습니다.",
+    "photo":"/images/editorial-coffee.jpg","photoAlt":"드리퍼에 커피를 내리는 모퉁이 로스터스 바리스타",
+    "business":{
+      "hours":"화~일 09:30~21:30 · 라스트오더 21:00\n매주 월요일 정기 휴무",
+      "directions":"전야제에서 북인천우체국 방향으로 도보 약 3분 (약 210m). 부평역 5번 출구에서도 도보 5분 거리입니다.",
+      "phone":"032-500-0101","facilities":["포장","무선 인터넷","간편결제","콘센트 좌석","반려동물 동반(테라스)"],
+      "menu":[{"name":"하우스 블렌드 아메리카노","price":4200},{"name":"부평 골목 라떼","price":5000},{"name":"오늘의 핸드드립","price":5800},{"name":"바스크 치즈케이크","price":6500}]
+    }
+  },
+  {
+    "id":9100000002,"name":"달빛 골목책방","category":"책방","district":"부평동","theme":"books",
+    "address":"인천 부평구 부평문화로 65 1층",
+    "description":"부평문화로 안쪽 조용한 1층에 자리한 독립서점입니다. 에세이와 동네 기록집, 작은 문구류를 큐레이션하며 저녁에는 소규모 독서 모임도 열립니다.",
+    "photo":"/images/bookshop.jpg","photoAlt":"책이 빼곡히 꽂힌 달빛 골목책방 서가",
+    "business":{
+      "hours":"수~일 12:00~20:30\n매주 월·화요일 휴무",
+      "directions":"전야제에서 부평문화로 방면 도보 약 4분 (약 290m). 1층 유리문 앞 작은 나무 간판이 보입니다.",
+      "phone":"032-500-0102","facilities":["지역화폐","포장","예약","독서 모임 공간","간편결제"],
+      "menu":[{"name":"독립출판 에세이 큐레이션","price":14000},{"name":"동네 산책 엽서 세트 (4매)","price":5500},{"name":"블라인드 북 패키지","price":16000},{"name":"저녁 낭독회 참가권","price":12000}]
+    }
+  },
+  {
+    "id":9100000003,"name":"손끝 도예공방","category":"공방","district":"부평동","theme":"studio",
+    "address":"인천 부평구 시장로 28 1층",
+    "description":"부평시장과 전야제 사이 골목에서 물레 체험과 생활 식기를 만드는 도예공방입니다. 초보자도 두 시간 원데이 클래스로 나만의 머그컵이나 앞접시를 빚어 볼 수 있습니다.",
+    "photo":"/images/atelier.jpg","photoAlt":"작업대 위 손끝 도예공방 도구",
+    "business":{
+      "hours":"화~토 11:00~20:00 (원데이 클래스 사전 예약)\n일·월요일 휴무",
+      "directions":"전야제에서 시장로 방면 도보 약 5분 (약 360m). 부평종합시장 남문 인근 1층 공방입니다.",
+      "phone":"032-500-0103","facilities":["예약","소규모 단체 이용","간편결제","포장"],
+      "menu":[{"name":"머그컵 원데이 클래스","price":42000},{"name":"손빚기 앞접시 2인 체험","price":75000},{"name":"수제 유약 찻잔 (1개)","price":18000},{"name":"생활 도자기 선물 포장","price":3000}]
+    }
+  },
+  {
+    "id":9100000004,"name":"부평 봄날꽃집","category":"꽃집","district":"부평동","theme":"flowers",
+    "address":"인천 부평구 부평대로 18 1층",
+    "description":"계절 생화와 작은 화분을 소담하게 묶어 주는 부평동 골목 꽃집입니다. 퇴근길 부담 없이 들를 수 있는 한 송이 포장과 기념일 맞춤 꽃다발 예약을 함께 받습니다.",
+    "photo":"/images/journal-lane.jpg","photoAlt":"햇살이 드는 부평 봄날꽃집 골목 풍경",
+    "business":{
+      "hours":"매일 10:30~20:00\n둘째·넷째 일요일 휴무",
+      "directions":"전야제에서 부평대로 사거리 방면 도보 약 6분 (약 420m). 부평역 6번 출구에서도 도보 4분 거리입니다.",
+      "phone":"032-500-0104","facilities":["예약","포장","당일 픽업","간편결제"],
+      "menu":[{"name":"오늘의 계절 한 송이 포장","price":5000},{"name":"미니 꽃다발 (S)","price":18000},{"name":"계절 맞춤 꽃다발 (M)","price":35000},{"name":"책상 위 미니 화분","price":12000}]
+    }
+  }
+]
+

@@ -1,0 +1,111 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795000000000,
+      "tag": "0000_swaps",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795070000000,
+      "tag": "0001_discoveries",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795090000000,
+      "tag": "0002_shop_visits",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1795990000000,
+      "tag": "0003_shop_information",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796080000000,
+      "tag": "0004_coupon_loop",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796166400000,
+      "tag": "0005_return_coupons",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1796252800000,
+      "tag": "0006_remove_demo_coupons",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1796339200000,
+      "tag": "0007_shop_stamps",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1796342400000,
+      "tag": "0008_partner_coupon_details",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1796346000000,
+      "tag": "0009_coupon_redemption_amounts",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1796349600000,
+      "tag": "0010_practice_coupons",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1796353200000,
+      "tag": "0011_sales_based_coupons",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1796356800000,
+      "tag": "0012_multi_stamps",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1796360400000,
+      "tag": "0013_admin_sessions",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1796364000000,
+      "tag": "0014_shop_pin_and_short_code",
+      "breakpoints": true
+    }
+  ]
+}

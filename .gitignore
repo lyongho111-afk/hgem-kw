@@ -1,0 +1,8 @@
+/data/
+/dist/
+/node_modules/
+/.openai/
+/.env
+/.env.*
+/worker/approval-hash.json
+/.idea/
